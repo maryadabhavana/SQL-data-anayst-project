@@ -156,20 +156,3 @@ After completing this project, you will be able to:
 
 ---
 
-## Future Improvements
-
-- Add JOIN queries
-- Create SQL Views
-- Use Window Functions
-- Build Stored Procedures
-- Connect SQL with Power BI
-
----
-
-## Author
-
-**Maryada Bhavana Reddy**
-
-Aspiring Data Analyst
-
-Python | SQL | Power BI | Excel | GitHub
