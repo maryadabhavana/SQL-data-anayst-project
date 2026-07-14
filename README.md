@@ -5,7 +5,6 @@ decode labs DA project 3
 ## Overview
 
 This project is part of the **DecodeLabs Industrial Training Program – Project 3**. The objective is to use SQL queries to extract meaningful insights from a dataset by applying filtering, sorting, grouping, and aggregation techniques. :contentReference[oaicite:0]{index=0}
-
 ---
 
 ## Objectives
